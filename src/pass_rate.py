@@ -74,7 +74,7 @@ def main():
     out = Path(args.out_dir)
     out.mkdir(parents=True, exist_ok=True)
     keep = [r["idx"] for r in records if 0 < r["n_correct"] < G]
-    (out / "pass_rate.json").write_text(json.dumps(records, ensure_ascii=False))
+    (out / "pass_rate.json").write_text(json.dumps(records, ensure_ascii=False, indent=1))
     (out / "keep.json").write_text(json.dumps(keep))
     summary = summarise(records, G) | {"n_keep": len(keep)}
     (out / "summary.json").write_text(json.dumps(summary, indent=2))
