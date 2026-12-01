@@ -54,8 +54,9 @@ against the other answers to the same problem. When all four answers get the sam
 correctness reward, only the format term differs between them. In run A this was the case
 for 52% of the training problems (50% all wrong, 2% all right); in an all-wrong group the
 model is simply pushed towards wrong answers that contain the phrase. The reward also
-ignores correct answers written another way: 13 of the SFT model's 34 correct test answers
-end in `\boxed{}` or a plain sentence instead of "the answer is" and would score 0.
+ignores correct answers written another way: 14 of the SFT model's 34 correct test answers
+would get no correctness reward (13 end in `\boxed{}` or a plain sentence instead of
+"the answer is", one writes "$20.00" for 20).
 
 **The update is too small to change the model.** With LoRA on the q/k projections only and
 a learning rate of 2e-5, the policy barely moves from the SFT model (KL ≈ 0.008 at the end of
