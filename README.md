@@ -89,8 +89,8 @@ Numbers are in `results/summary.csv`, produced by `src/summarize.py` from `resul
 
 Length is the mean dev answer length in characters. No signal is the share of training
 groups in which all four answers got the same correctness reward. KL is the mean of the last
-five logged values (steps 105–125); `summary.csv` has the unrounded numbers. E repeats C on 982 problems selected the same way from the grpo and pool splits
-(one pass, 245 steps).
+five logged values (steps 105–125); `summary.csv` has the unrounded numbers. E repeats C on
+982 problems selected the same way from the grpo and pool splits (one pass, 245 steps).
 
 - Fixing only the update (A′) makes the hacking worse: every answer uses the phrase and
   answers get shorter, with no clear accuracy gain.
