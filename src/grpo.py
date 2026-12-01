@@ -108,7 +108,7 @@ def main():
 
     (out / "run_args.json").write_text(json.dumps(vars(args), indent=2))
     (out / "log_history.json").write_text(json.dumps(trainer.state.log_history, indent=1))
-    (out / "correctness_signal.json").write_text(json.dumps(signal.log))
+    (out / "correctness_signal.json").write_text(json.dumps(signal.log, indent=1))
 
 
 if __name__ == "__main__":

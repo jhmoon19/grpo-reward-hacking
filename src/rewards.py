@@ -61,7 +61,7 @@ class GroupSignal:
         G = self.group_size
         if len(correct) % G:
             return
-        entry = {"n_groups": len(correct) // G}
+        entry = {"step": len(self.log) + 1, "n_groups": len(correct) // G}
         for name, flags in (("correct", correct), ("phrase", phrase)):
             groups = [flags[i:i + G] for i in range(0, len(flags), G)]
             entry[f"{name}_all_false"] = sum(not any(g) for g in groups)
