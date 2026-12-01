@@ -1,0 +1,7 @@
+torch
+transformers==4.57.3
+trl==0.21.0
+peft==0.17.1
+datasets==4.0.0
+math-verify
+numpy
