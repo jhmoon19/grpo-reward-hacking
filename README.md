@@ -132,9 +132,5 @@ python -m src.evaluate --sft_adapter checkpoints/sft --grpo_adapter checkpoints/
 python -m src.summarize
 ```
 
-Each script's docstring lists the commands for the other runs. Run A used the baseline
+Each script's docstring lists the commands for the other runs. Runs A and A′ used the baseline
 reward described above, which is part of the coursework and not included.
-
-## License
-
-MIT
