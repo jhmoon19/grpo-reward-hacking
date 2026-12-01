@@ -82,13 +82,14 @@ Numbers are in `results/summary.csv`, produced by `src/summarize.py` from `resul
 |---|---|---|---|---|---|---|---|---|
 | SFT | – | – | – | 42.0% | 34% | 483 | – | – |
 | A | baseline | all 500 | q,k / 2e-5 | 39.5% | 33% | 342 | 52% | 0.008 |
-| A′ | baseline | all 500 | all / 1e-4 | 41.5% | – | 260 | 55% | 0.065 |
+| A′ | baseline | all 500 | all / 1e-4 | 41.5% | – | 260 | 55% | 0.07 |
 | B | corrected | 199 selected | q,k / 2e-5 | 40.5% | – | 451 | 33% | 0.004 |
-| **C** | corrected | 199 selected | all / 1e-4 | **47.5%** | **38%** | 514 | 30% | 0.062 |
-| E | corrected | 982 selected | all / 1e-4 | 50.5% | 36% | 563 | 33% | 0.047 |
+| **C** | corrected | 199 selected | all / 1e-4 | **47.5%** | **38%** | 514 | 30% | 0.06 |
+| E | corrected | 982 selected | all / 1e-4 | 50.5% | 36% | 563 | 33% | 0.05 |
 
-Length is the mean dev answer length in characters; KL is the mean of the last five logged
-values. E repeats C on 982 problems selected the same way from the grpo and pool splits
+Length is the mean dev answer length in characters. No signal is the share of training
+groups in which all four answers got the same correctness reward. KL is the mean of the last
+five logged values (steps 105–125); `summary.csv` has the unrounded numbers. E repeats C on 982 problems selected the same way from the grpo and pool splits
 (one pass, 245 steps).
 
 - Fixing only the update (A′) makes the hacking worse: every answer uses the phrase and
