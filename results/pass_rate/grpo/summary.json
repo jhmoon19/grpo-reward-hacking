@@ -1,0 +1,9 @@
+{
+  "n_problems": 500,
+  "G": 4,
+  "all_wrong": 0.59,
+  "all_right": 0.012,
+  "mixed": 0.398,
+  "mean_accuracy": 0.159,
+  "n_keep": 199
+}

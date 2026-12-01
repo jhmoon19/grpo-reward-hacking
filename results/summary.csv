@@ -1,0 +1,7 @@
+run,reward,problems,lora,lr,dev_acc,test_acc,dev_length,no_signal,kl,dev_p_vs_A,test_p_vs_A
+SFT,-,-,-,-,0.42,0.34,483,,,,
+A,baseline,all 500,"q,k",2e-5,0.395,0.33,342,0.518,0.0082,,
+A2,baseline,all 500,all linear,1e-4,0.415,,260,0.554,0.065,0.659,
+B,corrected,199 mixed,"q,k",2e-5,0.405,,451,0.326,0.004,0.864,
+C,corrected,199 mixed,all linear,1e-4,0.475,0.38,514,0.304,0.0622,0.048,0.442
+E,corrected,982 mixed,all linear,1e-4,0.505,0.36,563,0.328,0.0474,0.013,0.736
